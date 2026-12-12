@@ -1,0 +1,11 @@
+# Olimpiadas de matemáticas
+
+> Preparación para las olimpiadas de matemáticas, de la nacional a la IMO: cómo reconocer cada familia de problemas de combinatoria, teoría de números, álgebra y geometría, las técnicas que la resuelven, problemas resueltos, simulacros con reloj y el trabajo de la delegación.
+
+Curso visual e interactivo de Alexander A. Ramírez M., con licencia CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/deed.es). Sitio: https://aaramirez.github.io/olimpiadas-de-matematicas/
+
+Cada página tiene su versión en Markdown (el mismo nombre con .md). El curso entero en un solo archivo: https://aaramirez.github.io/olimpiadas-de-matematicas/curso-completo.md
+
+## Tabla de contenido
+
+- [Tabla de contenido](https://aaramirez.github.io/olimpiadas-de-matematicas/temario.md)
